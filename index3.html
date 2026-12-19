@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>College Navbar</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: Georgia, "Times New Roman", serif;
+        background: #f5efe3;
+        color: #641e35;
+      }
+
+      /* ---Left: College logo--- */
+
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 40px;
+        height: 72px;
+        background: #641e35;
+        position: fixed;
+        width: 100%;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        text-decoration: none;
+        color: #f5efe3;
+        flex: 1;
+      }
+      .logo-mark {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        background: #e8d5b7;
+        color: #641e35;
+        font-weight: 700;
+        font-size: 1.1rem;
+      }
+      .logo-text {
+        font-size: 1rem;
+        font-weight: 600;
+        line-height: 1.25;
+        max-width: 240px;
+      }
+
+      /* ---Center: Navigation links--- */
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 36px;
+        list-style: none;
+      }
+      .nav-links a {
+        position: relative;
+        display: inline-block;
+        padding: 8px 22px;
+        color: #f5efe3;
+        text-decoration: none;
+        font-size: 1.1rem;
+        border-radius: 6px;
+      }
+      .nav-links a:hover {
+        border: 2px solid #e8d5b7;
+        color: #e8d5b7;
+      }
+
+      /* ---Right: Login button--- */
+
+      .nav-actions {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        flex: 1;
+      }
+      .login-btn {
+        padding: 10px 26px;
+        border-radius: 6px;
+        color: #f5efe3;
+        font-size: 1.1rem;
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+      }
+      .login-btn:hover {
+        border: 2px solid #e8d5b7;
+        color: #e8d5b7;
+      }
+
+      /* ---Demo content--- */
+
+      main {
+        padding: 132px 40px 60px;
+        text-align: center;
+        margin-bottom: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="navbar">
+      <!-- Left: College logo -->
+      <a href="#" class="logo">
+        <span class="logo-mark">Q</span>
+        <span class="logo-text">Quad AI School of Technology</span>
+      </a>
+
+      <!-- Center: Navigation links -->
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Courses</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right: Login button -->
+      <div class="nav-actions">
+        <a href="#" class="login-btn">Login</a>
+      </div>
+    </header>
+
+    <main>
+      <h1>Welcome to Quad AI School of Technology</h1>
+    </main>
+  </body>
+</html>
