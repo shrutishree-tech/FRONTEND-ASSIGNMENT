@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive Card Layout</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: Georgia, "Times New Roman", serif;
+        background-color: #f5efe3;
+        color: #641e35;
+        padding: 30px;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      h1 {
+        text-align: center;
+        margin-bottom: 35px;
+        color: #641e35;
+      }
+
+      /* --Desktop: 3 cards in one row-- */
+
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 25px;
+      }
+      .card {
+        width: calc(33.33% - 17px);
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        overflow: hidden;
+        text-align: center;
+      }
+      .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+      .card-body {
+        padding: 20px;
+      }
+      .card-body h2 {
+        font-size: 20px;
+        margin-bottom: 10px;
+        color: #641e35;
+      }
+      .card-body p {
+        font-size: 14px;
+        color: #555555;
+        line-height: 1.6;
+        margin-bottom: 15px;
+      }
+      .card-body button {
+        background-color: #641e35;
+        color: #f5efe3;
+        border: none;
+        padding: 10px 22px;
+        border-radius: 5px;
+        cursor: pointer;
+        font-family: Georgia, "Times New Roman", serif;
+      }
+      .card-body button:hover {
+        background-color: #8b354f;
+      }
+
+      /* --Tablet: 2 cards per row-- */
+
+      @media (max-width: 900px) {
+        .card {
+          width: calc(50% - 13px);
+        }
+      }
+
+      /* --Mobile: 1 card per row-- */
+
+      @media (max-width: 600px) {
+        body {
+          padding: 20px;
+        }
+        .card {
+          width: 100%;
+        }
+      }
+    </style>
+  </head>
+  <body>
+
+    <h1>Our Courses</h1>
+
+    <div class="container">
+
+      <!-- Card 1 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600" alt="Computer Technology" />
+        <div class="card-body">
+          <h2>Computer Science</h2>
+          <p>
+            Learn programming, computer fundamentals,
+            web development and modern technologies.
+          </p>
+          <button>Read More</button>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600" alt="Business Studies" />
+        <div class="card-body">
+          <h2>Business Studies</h2>
+          <p>
+            Explore management, marketing, business
+            strategies and entrepreneurship skills.
+          </p>
+          <button>Read More</button>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=600" alt="Artificial Intelligence" />
+        <div class="card-body">
+          <h2>Artificial Intelligence</h2>
+          <p>
+            Understand artificial intelligence,
+            machine learning and future technologies.
+          </p>
+          <button>Read More</button>
+        </div>
+      </div>
+
+    </div>
+
+  </body>
+</html>
